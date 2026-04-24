@@ -1,6 +1,10 @@
 # 🛰️ LEO Constellation Network Routing Simulator
 ### LEO 星際網絡路由模擬器
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://leo-flood-demo.streamlit.app/)
+
+**👉 [https://leo-flood-demo.streamlit.app/](https://leo-flood-demo.streamlit.app/)**
+
 An interactive, bilingual (English / Traditional Chinese) **Streamlit** web application for
 teaching and exploring routing algorithms in Low Earth Orbit satellite constellations.
 
